@@ -1,0 +1,64 @@
+# Query: shopping-logo.png
+# ContextLines: 1
+
+12 results - 12 files
+
+html:
+  265            <div class="col-4 text-center">
+  266:             <a href="ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  267              <a href="ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\about-us.html:
+  18            <div class="col-4 text-center">
+  19:             <a href="ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  20              <a href="ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\all-top-container.html:
+  37                <div class="col-4 text-center">
+  38:                 <a href="ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  39                  <a href="ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\cart.html:
+  18            <div class="col-4 text-center">
+  19:             <a href="login-ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  20              <div class="small-devices-logo"><a href="login-ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a></div>
+
+ecommerce\Responsive-Ecommerce-Website-master\ecommerce-price-men.html:
+  28                <div class="col-4 text-center">
+  29:                 <a href="ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  30                  <a href="ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\for-each-image.html:
+  264            <div class="col-4 text-center">
+  265:             <a href="ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  266              <a href="ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\logged_in_about_us.html:
+  18            <div class="col-4 text-center">
+  19:             <a href="login-ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  20              <a href="login-ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\logged_in_all_top_container.html:
+  37                <div class="col-4 text-center">
+  38:                 <a href="login-ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  39                  <a href="login-ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\logged_in_for-each-image.html:
+  264            <div class="col-4 text-center">
+  265:             <a href="login-ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  266              <a href="login-ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\Logged_in_product_page.html:
+  28                <div class="col-4 text-center">
+  29:                 <a href="login-ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  30                  <a href="login-ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\login-ecommerce.html:
+  27                  <div class="col-4 text-center">
+  28:                   <a href="login-ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  29                    <a href="login-ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a>
+
+ecommerce\Responsive-Ecommerce-Website-master\payment.html:
+  18            <div class="col-4 text-center">
+  19:             <a href="login-ecommerce.html"><img src="Images/v-s-logo-png-transparent.png" height="130px" class="color logo-1 logo-sift"></a>
+  20              <div class="small-devices-logo"><a href="login-ecommerce.html"><img src="Images/pinterest_icon.png" height="70px" class=" color logo-2 mt-1 ml-2"></a></div>
